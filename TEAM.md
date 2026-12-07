@@ -1,27 +1,15 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Tên nhóm: NguyenBaoDuy (cá nhân) · Lớp: L3B · Repo: K5-L3B-Track3-Day21-NguyenBaoDuy-2A202603890-LoRASFT
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
-
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+| 1 | Nguyễn Bảo Duy (trưởng nhóm) | 2A202603890 | Làm toàn bộ CP1–CP4 và báo cáo | đã nộp |
 
 # Cá nhân
 
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
+## NguyenBaoDuy-2A202603890
 
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Checkpoint đã làm: CP1 / CP2 / CP3 / CP4
+- Đã làm gì: Chạy mask audit và viết nhận xét; train LoRA (r=16, α=32, all-linear) cho contract tool-call trên Colab T4. So sánh base (zero/few-shot) với adapted trên cùng 60 dev task kèm regression SQL, export GGUF f16 / Q8_0 / Q4_K_M và đo lại trên dev; viết REPORT.
+- Đóng góp: 100%

@@ -1,4 +1,3 @@
-<!-- auto --> (bước 1 tự sinh file này; viết phần nhận xét của bạn ở cuối rồi xoá dòng auto)
 # Mask audit · A-0002 · decision 3/4
 
 Người dùng: Lo lx-0260 bi tre, doi sang xe khac phu hop giup toi.
@@ -41,4 +40,4 @@ Người dùng: Lo lx-0260 bi tre, doi sang xe khac phu hop giup toi.
 
 ## Nhận xét của bạn
 
-<!-- 3–5 câu: phần nào bị loại, vì sao tool result không được tính loss, điều gì xảy ra nếu dùng mode "everything". -->
+Ở row mẫu A-0002 (quyết định 3/4), chỉ khối `<tool_call>{"name": "assign_vehicle", ...}</tool_call><|im_end|>` của quyết định cuối được tính loss: 37/1194 token, khoảng 3.1%. Mọi thứ phía trước (system prompt chứa luật và schema tool, câu hỏi của người dùng, các lượt `get_shipment` và `find_vehicles` trước đó, và mọi `<tool_response>`) đều là context: model nhìn thấy nhưng không bị chấm loss. Tool result bị loại vì đó là dữ liệu môi trường (database) trả về chứ không phải thứ model sinh ra; nếu train lên nó, model sẽ học tự bịa kết quả tool (ví dụ tự viết danh sách xe) thay vì gọi tool rồi chờ kết quả thật. Với mode `everything`, số token mang loss tăng từ 37 lên 1194, nên phần lớn gradient đổ vào việc chép lại system prompt, câu hỏi và tool result thay vì học ra quyết định đúng. Prompt lúc inference là prefix của text training (`True`), còn nếu render cả trajectory thành một chuỗi thì chỉ 1/4 lượt có prefix đúng; đó là lý do dữ liệu được tách thành mỗi quyết định một row.
