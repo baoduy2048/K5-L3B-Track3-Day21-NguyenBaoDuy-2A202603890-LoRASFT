@@ -4,7 +4,7 @@ Tên nhóm: NguyenBaoDuy (cá nhân) · Lớp: L3B · Repo: K5-L3B-Track3-Day21-
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Nguyễn Bảo Duy (trưởng nhóm) | 2A202603890 | Làm toàn bộ CP1–CP4 và báo cáo | chưa |
+| 1 | Nguyễn Bảo Duy (trưởng nhóm) | 2A202603890 | Làm toàn bộ CP1–CP4 và báo cáo | đã nộp |
 
 # Cá nhân
 
